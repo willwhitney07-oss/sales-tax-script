@@ -1,0 +1,25 @@
+# Shopping Cost Calculator
+
+# Ask the user for the price of the item
+price = float(input("Enter the price of one item: "))
+
+# Ask the user for the number of items
+quantity = int(input("Enter the quantity of items: "))
+
+# Ask the user for the sales tax percentage
+tax_rate = float(input("Enter the sales tax rate (for example, 7 for 7%): "))
+
+# Calculate the subtotal (price before tax)
+subtotal = price * quantity
+
+# Calculate the tax amount
+tax_amount = subtotal * (tax_rate / 100)
+
+# Calculate the total cost
+total = subtotal + tax_amount
+
+# Show the results
+print("\n--- Purchase Summary ---")
+print("Subtotal: $", round(subtotal, 2))
+print("Tax: $", round(tax_amount, 2))
+print("Total: $", round(total, 2))
